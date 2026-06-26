@@ -1,0 +1,4 @@
+SHORT CUTS
+
+div#first
+#second
